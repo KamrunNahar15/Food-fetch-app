@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Cards Fetching App</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-green-100">
+    <main class="flex flex-col justify-center items-center bg-green-100 h-fit">
+      <h1 class="text-3xl pt-32 text-green-600 p-8 text-center">
+        Lets get the Flavour of Nations
+      </h1>
+      <div>
+        <input
+          type="text"
+          id="ipt"
+          class="input outline-2 outline-green-400 rounded-xl"
+          placeholder="Enter a Country Name"
+        />
+        <button id="btn" class="btn bg-green-600 px-6 py-4 rounded-xl text-white">
+          Search
+        </button>
+      </div>
+      <div id="container" class="container"></div>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>

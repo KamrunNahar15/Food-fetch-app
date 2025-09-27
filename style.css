@@ -1,0 +1,46 @@
+@import url("https://fonts.googleapis.com/css2?family=Delius&display=swap");
+
+* {
+  font-family: "Delius";
+  font-weight: 500;
+}
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+  padding: 5rem 1rem;
+  place-items: center;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  border-radius: 2rem;
+  border: 1px solid #05df72;
+}
+.image {
+  width: 100%;
+  border-radius: 0.5rem;
+}
+.title {
+  margin-top: 0.5rem;;
+}
+
+
+
+.input {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid;
+  border-radius: o.5rem;
+}
+
+.btn {
+    padding: 0.5rem 1rem;
+    background-color: #05df72;
+    color: aliceblue;
+    border: none;
+    border-radius: 0.5rem;
+}
